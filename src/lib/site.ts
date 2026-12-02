@@ -18,7 +18,7 @@ export const siteConfig = {
     bio: "We go through exam notices (and the guides that report them), test every size preset in our own tools, and write up what you actually need to know to get your form accepted.",
   },
   // Set NEXT_PUBLIC_ADSENSE_CLIENT (e.g. ca-pub-1234567890123456) to load AdSense.
-  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "",
+  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-4307704738416326",
 };
 
 export const mainNav = [
